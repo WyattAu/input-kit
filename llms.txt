@@ -1,0 +1,14 @@
+# input-kit
+
+> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [input-kit](https://docs.rs/input-kit): v?, 
+
+## Docs
+
+- [input-kit site](https://input-kit.wyattau.com/)
+- [Source](https://github.com/WyattAu/input-kit)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
