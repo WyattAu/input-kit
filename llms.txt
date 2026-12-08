@@ -1,10 +1,10 @@
 # input-kit
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> Toolkit-neutral text-composition semantics for Rust: IME preedit state machine, grapheme-cluster caret mapping, and dead-key composition. Pure logic, no windowing or widget dependency. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [input-kit](https://docs.rs/input-kit): v?, 
+- [input-kit](https://docs.rs/input-kit): v0.1.0, Toolkit-neutral text-composition semantics for Rust: IME preedit state machine, grapheme-cluster caret mapping, and dead-key composition. Pure logic, no windowing or widget dependency
 
 ## Docs
 
